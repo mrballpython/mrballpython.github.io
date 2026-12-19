@@ -1,16 +1,25 @@
-## Hi there 👋
+# Ilya Alekseev
 
-<!--
-**mrballpython/mrballpython** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance 3D designer and industrial design student working in product visualization, CAD modeling and industrial design.
 
-Here are some ideas to get you started:
+I create clear product imagery and precise models for prototyping, helping clients present and develop physical products. My main tools are Plasticity, Rhino and Blender.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Specialization
+
+- Product visualization
+- CAD modeling for prototyping
+- Product and industrial design
+
+## Portfolio
+
+- International: [ilyaalekseev.com](https://ilyaalekseev.com/)
+- Russia: [ru.ilyaalekseev.com](https://ru.ilyaalekseev.com/)
+
+The portfolio is available in English and Russian. This repository contains its published website files.
+
+## Contact
+
+- Email: [ilyaalexeeev9@gmail.com](mailto:ilyaalexeeev9@gmail.com)
+- Telegram: [@mrballpython](https://t.me/mrballpython)
+
+Based in Moscow, available for remote projects.
